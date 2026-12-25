@@ -21,7 +21,7 @@
 						<div class="inner">
 							<!-- Header -->
 								<header id="header">
-									<a href="index.html" class="logo"><strong>Kaivalya Mase</strong></a>
+									<a href="index.html" class="logo"><strong>Home</strong></a>
 									<nav id="nav" class="links">
 										<ul class="icons">
 										<li><a href="projects.html"><span class="label">Projects</span></a></li> 
@@ -53,7 +53,7 @@
 											<li>Building the surrogate model for geometric factor prediction</li>
 										</ul></p>
 										<p>I worked on the automation of the simulations, writing a script for simulating 800 instances of the specimen, changing crack length and notch angle. The global mesh used quad elements with Barsoum elements around the crack tip to capture the stress singularity.</p>
-										<p>The ML model used polynomial regression as the SIF depended only on the crack length.</p>
+										<p>We found that the notch angle did not change the SIF values computed, and hence a linear regression model was developed with the crack length as the only parameter.	</p>
 										<h4>Photos</h4>
 										<p style="text-align: center;">
 										<img src="assets/images/fracture_DCT_specimen.png" alt="schematic of the DCT specimen" style="width: 25%; height: 1 auto;">
@@ -70,14 +70,30 @@
 										</ul></p>
 										<p>
 											I worked on the CFD validation of the airfoil along with two other members, setting mesh geometry near and beyond the airfoil and performing a mesh convergence study. 
-											An important modeling choice differentiating our solution was incorporating the propeller as a '<b>momentum source</b>'. However, this choice led us to not ignore swirl effects in the flow.
+											An important modeling choice differentiating our solution was incorporating the propeller as a '<b>momentum source</b>'. However, this choice meant that swirl was not accounted for in the model.<br>
 											The final design was an albatross-inspired biomimetic blown-wing with a flap.
 											We placed fourth out of twenty-three participating IITs in the problem statement.
 										</p>
 										<h4>Photos</h4>
 										<p style="text-align: center;">
+											<!--
 										<img src="assets/images/wing_top.jpeg" alt="top view of the wing" style="width: 20%; height: 1 auto;">
-										<img src="assets/images/wing.jpeg" alt="isometric (hopefully) view of the product" style="width: 20%; height: auto;">
+										<img src="assets/images/wing.jpeg" alt="isometric (hopefully) view of the product" style="width: 20%; height: auto;"> -->
+										<figure>
+												<img src="C:\Personal Folder\kaivalya-mase.github.io\assets\images\aerofoil.png" alt="Aerofoil" style="width: 50%; height: auto;">
+												<figcaption>The aerofoil used</figcaption>
+										</figure>
+										<div class="figure-row">
+  										<figure>
+    										<img src="assets/images/CL_vs_aoa.png" alt="C_L vs angle of attack at take-off">
+    										<figcaption>Fig. 1: C<sub>L</sub> vs angle of attack (take-off)</figcaption>
+  										</figure>
+  										<figure>
+    										<img src="assets/images/LD_vs_aoa.png" alt="L/D ratio vs angle of attack at cruise">
+    										<figcaption>Fig. 2: L/D vs angle of attack (cruise)</figcaption>
+  										</figure>
+										</div>
+										
 										</p>
 										
 										<h2>Formula SAE</h2>

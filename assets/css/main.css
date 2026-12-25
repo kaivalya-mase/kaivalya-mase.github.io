@@ -1,5 +1,6 @@
 @import url(fontawesome-all.min.css);
 @import url("https://fonts.googleapis.com/css?family=Open+Sans:400,600,400italic,600italic|Roboto+Slab:400,700");
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap');
 /*
 	Editorial by HTML5 UP
 	html5up.net | @ajlkn
@@ -92,8 +93,11 @@ body {
 
 /* Type */
 body, input, select, textarea {
-  color: #7f888f;
-  font-family: "Open Sans", sans-serif;
+  color:  #3d4449;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  /*font-family: "Open Sans", sans-serif;*/
+  font-family: "IBM Plex Sans", sans-serif;
   font-size: 13pt;
   font-weight: 400;
   line-height: 1.65; }
@@ -2303,6 +2307,51 @@ text-align: center; }
   margin-left: auto;
 }
 
+figure {
+  margin: 1.5rem auto;
+  text-align: center;
+}
+
+figure img {
+  max-width: 100%;   /* scales on small screens */
+  height: auto;
+}
+
+figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  font-style: italic;
+  color: #666;
+}
+
+.figure-row {
+  display: flex;
+  flex-wrap: wrap;            /* stacks on narrow screens */
+  justify-content: center;
+  gap: 1.5rem;
+}
+.figure-row figure { flex: 1 1 250px; max-width: 400px; margin: 0; text-align: center; }
+.figure-row img { width: 100%; height: auto; }
+
+.map { text-align: center; }  
+.branches {
+  display: grid; gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  /*border-top: 2px solid #0a468f; padding-top: 1.5rem;*/
+}
+.map h3 { font-size: 1.1rem; }
+.map ul { list-style: none; padding: 0; }
+.map li {
+  border: 1.5px solid #0a468f; border-radius: 0.4rem;
+  padding: .3rem .5rem; margin-bottom: .4rem; font-size: .9rem;
+}
+.map li.now { border-style: dashed; background: #eef4fb; }
+
+
+#header > .logo {
+  flex: 0 0 auto;      /* only as wide as the text */
+  margin-right: auto;  /* keeps the nav on the right */
+}
 
 
 /*added stuff ends*/
